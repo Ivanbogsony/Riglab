@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RigLab — Конфигуратор ПК</title><style>STYLE</style></head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" data-do="home" aria-label="RigLab"><span>!stack-2</span>RigLab</button>
+<nav><button class="active" data-do="home">!cube Конфигуратор</button><button data-do="catalog">!layout-grid Каталог</button><button data-do="saved">!folder Мои сборки</button></nav>
+<div class="tools"><button id="theme" title="Сменить тему" class="icon" data-do="theme">!moon</button><button class="outline" data-do="export">!download <span>Экспорт</span></button></div>
+</div></header>
+<main class="wrap">
+<section class="left">
+<div id="stage">
+<canvas tabindex="0" aria-label="Модель компьютера. Поворот мышью или стрелками, масштаб колёсиком."></canvas>
+<div id="fallback" hidden></div>
+<div class="seg float"><button class="chosen" data-do="whole">!cube В сборе</button><button data-do="explode">!stack-2 В разборе</button></div>
+<button class="icon float" title="На весь экран" id="expand" data-do="expand">!maximize</button>
+<div class="zoom float"><button class="icon" title="Приблизить" data-do="plus">!plus</button><button class="icon" title="Отдалить" data-do="minus">!minus</button><button class="icon" title="Исходный ракурс" data-do="reset">!rotate-2</button></div>
+<div class="swatches float" id="palette"></div>
+<span class="hint">!rotate-360 Вращайте мышью</span>
+</div>
+<div id="health"></div>
+</section>
+<section class="right">
+<div class="heading"><h1 id="name"></h1><button class="icon" data-do="rename" title="Переименовать">!pencil</button><button class="icon" title="Действия со сборкой" data-do="actions">!dots</button></div>
+<div id="list"></div>
+<div class="total"><button data-do="prices" id="sum"></button><button class="primary" data-do="save">!device-floppy Сохранить сборку</button></div>
+</section>
+</main><dialog aria-label="Настройки сборки"><div id="modal"></div></dialog><div role="status" id="toast"></div><script>SCRIPT</script></body></html>

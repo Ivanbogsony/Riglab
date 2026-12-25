@@ -1,0 +1,16 @@
+{
+  "name": "riglab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node bundle.cjs",
+    "test": "node qa.cjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.170.0",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@tabler/icons": "3.62.0"
+  }
+}

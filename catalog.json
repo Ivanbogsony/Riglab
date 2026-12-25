@@ -1,0 +1,3148 @@
+[
+  [
+    {
+      "name": "AMD Ryzen 5 3600",
+      "spec": "AM4 · 6 ядер / 12 потоков · до 4.2 ГГц · 65 Вт",
+      "p": 5500,
+      "w": 65,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 3600X",
+      "spec": "AM4 · 6 ядер / 12 потоков · до 4.4 ГГц · 95 Вт",
+      "p": 6400,
+      "w": 95,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 3600XT",
+      "spec": "AM4 · 6 ядер / 12 потоков · до 4.5 ГГц · 95 Вт",
+      "p": 7200,
+      "w": 95,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 3500",
+      "spec": "AM4 · 6 ядер / 6 потоков · до 4.1 ГГц · 65 Вт",
+      "p": 3700,
+      "w": 65,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 3500X",
+      "spec": "AM4 · 6 ядер / 6 потоков · до 4.1 ГГц · 65 Вт",
+      "p": 4300,
+      "w": 65,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 3400G",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4.2 ГГц · 65 Вт",
+      "p": 4600,
+      "w": 65,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 3400GE",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4 ГГц · 35 Вт",
+      "p": 4500,
+      "w": 35,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 3350G",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4 ГГц · 65 Вт",
+      "p": 4100,
+      "w": 65,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 3350GE",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 3.9 ГГц · 35 Вт",
+      "p": 4200,
+      "w": 35,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 3600",
+      "spec": "AM4 · 6 ядер / 12 потоков · до 4.2 ГГц · 65 Вт",
+      "p": 5400,
+      "w": 65,
+      "apu": false
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 3400G",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4.2 ГГц · 65 Вт",
+      "p": 4800,
+      "w": 65,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 3400GE",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4 ГГц · 35 Вт",
+      "p": 4650,
+      "w": 35,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 3350G",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 4 ГГц · 65 Вт",
+      "p": 4200,
+      "w": 65,
+      "apu": true
+    },
+    {
+      "name": "AMD Ryzen 5 PRO 3350GE",
+      "spec": "AM4 · 4 ядра / 8 потоков · до 3.9 ГГц · 35 Вт",
+      "p": 4300,
+      "w": 35,
+      "apu": true
+    }
+  ],
+  [
+    {
+      "name": "ID-COOLING SE-903-XT",
+      "h": 123,
+      "w": 130,
+      "spec": "AM4 · 123 мм · до 130 Вт",
+      "p": 1500,
+      "url": "https://www.idcooling.com/product/detail?id=274"
+    },
+    {
+      "name": "ID-COOLING SE-903-XT FRGB",
+      "h": 123,
+      "w": 130,
+      "spec": "AM4 · 123 мм · до 130 Вт",
+      "p": 1500,
+      "url": "https://www.idcooling.com/product/detail?id=502"
+    },
+    {
+      "name": "ID-COOLING SE-902-SD",
+      "h": 123,
+      "w": 100,
+      "spec": "AM4 · 123 мм · до 100 Вт",
+      "p": 1000,
+      "url": "https://www.idcooling.com/product/detail?id=199"
+    },
+    {
+      "name": "ID-COOLING SE-903-SD",
+      "h": 123,
+      "w": 130,
+      "spec": "AM4 · 123 мм · до 130 Вт",
+      "p": 1500,
+      "url": "https://www.idcooling.com/product/detail?id=198"
+    },
+    {
+      "name": "ID-COOLING SE-904-XT",
+      "h": 123,
+      "w": 180,
+      "spec": "AM4 · 123 мм · до 180 Вт",
+      "p": 2400,
+      "url": "https://www.idcooling.com/product/detail?id=579"
+    },
+    {
+      "name": "ID-COOLING SE-914-XT",
+      "h": 126,
+      "w": 150,
+      "spec": "AM4 · 126 мм · до 150 Вт",
+      "p": 1800,
+      "url": "https://www.idcooling.com/product/detail?id=215"
+    },
+    {
+      "name": "ID-COOLING SE-214-XT",
+      "h": 151,
+      "w": 180,
+      "spec": "AM4 · 151 мм · до 180 Вт",
+      "p": 2400,
+      "url": "https://www.idcooling.com/product/detail?id=482"
+    },
+    {
+      "name": "ID-COOLING SE-214-XT PLUS",
+      "h": 150,
+      "w": 200,
+      "spec": "AM4 · 150 мм · до 200 Вт",
+      "p": 2800,
+      "url": "https://www.idcooling.com/product/detail?id=483"
+    },
+    {
+      "name": "ID-COOLING SE-224-XT",
+      "h": 154,
+      "w": 180,
+      "spec": "AM4 · 154 мм · до 180 Вт",
+      "p": 2400,
+      "url": "https://www.idcooling.com/product/detail?id=210"
+    },
+    {
+      "name": "ID-COOLING SE-224-XTS",
+      "h": 151,
+      "w": 220,
+      "spec": "AM4 · 151 мм · до 220 Вт",
+      "p": 3300,
+      "url": "https://www.idcooling.com/product/detail?id=318"
+    },
+    {
+      "name": "ID-COOLING SE-225-XT",
+      "h": 154,
+      "w": 220,
+      "spec": "AM4 · 154 мм · до 220 Вт",
+      "p": 3300,
+      "url": "https://www.idcooling.com/product/detail?id=232"
+    },
+    {
+      "name": "ID-COOLING SE-226-XT",
+      "h": 154,
+      "w": 250,
+      "spec": "AM4 · 154 мм · до 250 Вт",
+      "p": 4000,
+      "url": "https://www.idcooling.com/product/detail?id=268"
+    },
+    {
+      "name": "ID-COOLING SE-234-ARGB",
+      "h": 154,
+      "w": 200,
+      "spec": "AM4 · 154 мм · до 200 Вт",
+      "p": 2800,
+      "url": "https://www.idcooling.com/product/detail?id=186"
+    },
+    {
+      "name": "ID-COOLING SE-206-XT",
+      "h": 156,
+      "w": 250,
+      "spec": "AM4 · 156 мм · до 250 Вт",
+      "p": 4000,
+      "url": "https://www.idcooling.com/product/detail?id=329"
+    },
+    {
+      "name": "ID-COOLING SE-207-XT",
+      "h": 157,
+      "w": 280,
+      "spec": "AM4 · 157 мм · до 280 Вт",
+      "p": 4700,
+      "url": "https://www.idcooling.com/product/detail?id=235"
+    },
+    {
+      "name": "ID-COOLING SE-207-XT SLIM",
+      "h": 135,
+      "w": 220,
+      "spec": "AM4 · 135 мм · до 220 Вт",
+      "p": 3300,
+      "url": "https://www.idcooling.com/product/detail?id=312"
+    },
+    {
+      "name": "ID-COOLING IS-47-XT",
+      "h": 47,
+      "w": 95,
+      "spec": "AM4 · 47 мм · до 95 Вт",
+      "p": 1800,
+      "url": "https://www.idcooling.com/product/detail?id=335"
+    },
+    {
+      "name": "ID-COOLING IS-55",
+      "h": 57,
+      "w": 150,
+      "spec": "AM4 · 57 мм · до 150 Вт",
+      "p": 2700,
+      "url": "https://www.idcooling.com/product/detail?id=326"
+    },
+    {
+      "name": "ID-COOLING IS-67-XT",
+      "h": 67,
+      "w": 150,
+      "spec": "AM4 · 67 мм · до 150 Вт",
+      "p": 2700,
+      "url": "https://www.idcooling.com/product/detail?id=395"
+    },
+    {
+      "name": "ID-COOLING FROZN A410",
+      "h": 152,
+      "w": 220,
+      "spec": "AM4 · 152 мм · до 220 Вт",
+      "p": 3300,
+      "url": "https://www.idcooling.com/product/detail?id=411"
+    },
+    {
+      "name": "ID-COOLING FROZN A610",
+      "h": 155,
+      "w": 250,
+      "spec": "AM4 · 155 мм · до 250 Вт",
+      "p": 4000,
+      "url": "https://www.idcooling.com/product/detail?id=412"
+    },
+    {
+      "name": "ID-COOLING FROZN A620",
+      "h": 154,
+      "w": 270,
+      "spec": "AM4 · 154 мм · до 270 Вт",
+      "p": 4400,
+      "url": "https://www.idcooling.com/product/detail?id=410"
+    },
+    {
+      "name": "ID-COOLING FROZN A720",
+      "h": 163,
+      "w": 300,
+      "spec": "AM4 · 163 мм · до 300 Вт",
+      "p": 5200,
+      "url": "https://www.idcooling.com/product/detail?id=441"
+    }
+  ],
+  [
+    {
+      "name": "Gigabyte B450M K",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "MSI B450M-A PRO MAX II",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "ASRock B450M/ac R2.0",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M-HDV R4.0",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Asus Prime B450M-A II",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Gigabyte B450M DS3H",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M PRO4 R2.0",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M Steel Legend",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-VDH MAX",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Gigabyte B450M DS3H WIFI",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus PRIME B450M-K II",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "ASRock B450M Pro4",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M/AC",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus PRIME B450M-A",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Biostar B450MHP",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Gigabyte B450M DS3H V2",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus TUF GAMING B450M-PLUS II",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M MORTAR MAX",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M MORTAR TITANIUM",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M GAMING PLUS",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "MSI B450M-A PRO MAX",
+      "s": 2,
+      "m": 64,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 64 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Gigabyte B450M S2H",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "MSI B450M PRO-M2 MAX",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Gigabyte B450M DS3H V3 (rev. 1.5)",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus TUF B450M-PLUS GAMING",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M BAZOOKA MAX WIFI",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Biostar B450MH",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Asus PRIME B450M-K",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Gigabyte B450M GAMING",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "ASRock B450M-HDV",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Gigabyte B450M AORUS ELITE",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M Pro4-F",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M MORTAR",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus TUF B450M-PRO GAMING",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-VDH",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Gigabyte B450M H",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Asus PRIME B450M-A/CSM",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M BAZOOKA V2",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus TUF GAMING B450M-PRO II",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M Steel Legend Pink",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M BAZOOKA",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-VDH PLUS",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "ASRock B450M Pro4-F R2.0",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Asus TUF GAMING B450M-PRO S",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-M2",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "MSI B450M BAZOOKA PLUS",
+      "s": 4,
+      "m": 64,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 64 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-M2 V2",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    },
+    {
+      "name": "Biostar B450MX",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Biostar B450MX-S",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "MSI B450M PRO-VDH V2",
+      "s": 4,
+      "m": 128,
+      "spec": "AM4 · mATX · 4 слота DDR4 · до 128 ГБ",
+      "p": 6200
+    },
+    {
+      "name": "Biostar B450MHC",
+      "s": 2,
+      "m": 32,
+      "spec": "AM4 · mATX · 2 слота DDR4 · до 32 ГБ",
+      "p": 4900
+    }
+  ],
+  [
+    {
+      "name": "Sapphire NITRO+ RX 580 8 ГБ",
+      "l": 260,
+      "w": 235,
+      "v": 8,
+      "pins": "8 + 6",
+      "spec": "GDDR5 · 260 мм · 1411 МГц · Black",
+      "p": 7200
+    },
+    {
+      "name": "Sapphire NITRO+ RX 580 4 ГБ",
+      "l": 260,
+      "w": 235,
+      "v": 4,
+      "pins": "8 + 6",
+      "spec": "GDDR5 · 260 мм · 1411 МГц · Black / Silver",
+      "p": 5800
+    },
+    {
+      "name": "Sapphire NITRO+ SE RX 580 8 ГБ",
+      "l": 260,
+      "w": 235,
+      "v": 8,
+      "pins": "8 + 6",
+      "spec": "GDDR5 · 260 мм · 1430 МГц · Blue / White",
+      "p": 7200
+    },
+    {
+      "name": "Sapphire NITRO+ LE RX 580 8 ГБ",
+      "l": 260,
+      "w": 235,
+      "v": 8,
+      "pins": "8 + 6",
+      "spec": "GDDR5 · 260 мм · 1450 МГц · Black",
+      "p": 7200
+    },
+    {
+      "name": "Sapphire NITRO+ RX 580 4 ГБ",
+      "l": 260,
+      "w": 235,
+      "v": 4,
+      "pins": "8 + 6",
+      "spec": "GDDR5 · 260 мм · 1411 МГц · Black",
+      "p": 5800
+    },
+    {
+      "name": "XFX GTS XXX RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1386 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Sapphire PULSE RX 580 8 ГБ",
+      "l": 230,
+      "w": 225,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 230 мм · 1366 МГц · Black",
+      "p": 6600
+    },
+    {
+      "name": "MSI RX 580 8 ГБ",
+      "l": 243,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 243 мм · 1340 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Asus ROG STRIX TOP RX 580 8 ГБ",
+      "l": 298,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 298 мм · 1431 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "MSI ARMOR OC RX 580 8 ГБ",
+      "l": 269,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 269 мм · 1366 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte GAMING RX 580 8 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1355 МГц · Black / Orange",
+      "p": 6100
+    },
+    {
+      "name": "MSI GAMING X RX 580 8 ГБ",
+      "l": 276,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 276 мм · 1393 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "XFX GTS RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1425 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "PowerColor Red Devil RX 580 8 ГБ",
+      "l": 255,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 255 мм · 1380 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Asus DUAL RX 580 8 ГБ",
+      "l": 242,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 242 мм · 1380 МГц · Black / Silver",
+      "p": 6100
+    },
+    {
+      "name": "MSI ARMOR OC RX 580 4 ГБ",
+      "l": 269,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 269 мм · 1366 МГц · Black / White",
+      "p": 4700
+    },
+    {
+      "name": "ASRock Phantom Gaming D RX 580 8 ГБ",
+      "l": 236,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 236 мм · 1370 МГц · Black / Silver",
+      "p": 6100
+    },
+    {
+      "name": "XFX GTS RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1405 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "XFX GTS XXX Edition RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1257 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "Asus ROG STRIX RX 580 8 ГБ",
+      "l": 298,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 298 мм · 1380 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "PowerColor Red Dragon RX 580 8 ГБ",
+      "l": 255,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 255 мм · 1350 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "XFX Black Edition RX 580 8 ГБ",
+      "l": 279,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 279 мм · 1425 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "XFX RX-580P427D6 RX 580 4 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1386 МГц · Black / Red",
+      "p": 4700
+    },
+    {
+      "name": "MSI ARMOR RX 580 8 ГБ",
+      "l": 269,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 269 мм · 1340 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte AORUS RX 580 8 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1380 МГц · Black / Orange",
+      "p": 6100
+    },
+    {
+      "name": "MSI ARMOR MK2 OC RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1380 МГц · Red / Black",
+      "p": 6100
+    },
+    {
+      "name": "PowerColor AXRX 580 8GBD5-3DHDV2/OC 8 ГБ",
+      "l": 255,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 255 мм · 1350 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "Sapphire PULSE RX 580 4 ГБ",
+      "l": 230,
+      "w": 225,
+      "v": 4,
+      "pins": "8",
+      "spec": "GDDR5 · 230 мм · 1366 МГц · Black",
+      "p": 5200
+    },
+    {
+      "name": "MSI V1 RX 580 8 ГБ",
+      "l": 198,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 198 мм · 1340 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Asus AREZ Dual OC RX 580 8 ГБ",
+      "l": 242,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 242 мм · 1380 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte GAMING RX 580 4 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1355 МГц · Black / Orange",
+      "p": 4700
+    },
+    {
+      "name": "XFX GTS XXX RX 580 4 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1386 МГц · Black",
+      "p": 4700
+    },
+    {
+      "name": "Asus DUAL RX 580 4 ГБ",
+      "l": 242,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 242 мм · 1380 МГц · Black / White",
+      "p": 4700
+    },
+    {
+      "name": "ASRock Phantom Gaming X RX 580 8 ГБ",
+      "l": 279,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 279 мм · 1380 МГц · Black / Silver",
+      "p": 6100
+    },
+    {
+      "name": "MSI GAMING X RX 580 4 ГБ",
+      "l": 276,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 276 мм · 1393 МГц · Black / Red",
+      "p": 4700
+    },
+    {
+      "name": "Asus STRIX RX 580 8 ГБ",
+      "l": 298,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 298 мм · 1360 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "MSI ARMOR X RX 580 8 ГБ",
+      "l": 270,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 270 мм · 1366 МГц · Silver / Black",
+      "p": 6100
+    },
+    {
+      "name": "MSI ARMOR RX 580 4 ГБ",
+      "l": 269,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 269 мм · 1340 МГц · Black / White",
+      "p": 4700
+    },
+    {
+      "name": "Sapphire PULSE OC Lite RX 580 8 ГБ",
+      "l": 230,
+      "w": 225,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 230 мм · 1350 МГц · Black / Silver",
+      "p": 6600
+    },
+    {
+      "name": "Gigabyte AORUS XTREME RX 580 8 ГБ",
+      "l": 276,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 276 мм · 1439 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "ASRock Phantom Gaming Elite RX 580 8 ГБ",
+      "l": 240,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 240 мм · 1345 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "MSI GT RX 580 8 ГБ",
+      "l": 237,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 237 мм · 1360 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte AORUS RX 580 4 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1380 МГц · Black / Orange",
+      "p": 4700
+    },
+    {
+      "name": "Asus DUAL RX 580 4 ГБ",
+      "l": 242,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 242 мм · 1360 МГц · Black / White",
+      "p": 4700
+    },
+    {
+      "name": "PowerColor Red Devil Golden Sample RX 580 8 ГБ",
+      "l": 255,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 255 мм · 1425 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "XFX DD RX 580 8 ГБ",
+      "l": 266,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 266 мм · 1386 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "PowerColor Red Dragon RX 580 4 ГБ",
+      "l": 255,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 255 мм · 1350 МГц · Black / Red",
+      "p": 4700
+    },
+    {
+      "name": "XFX GTR-S RX 580 8 ГБ",
+      "l": 280,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 280 мм · 1450 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "Diamond RX580D58G RX 580 8 ГБ",
+      "l": 267,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 267 мм · 1340 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte GAMING MI RX 580 8 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1355 МГц · Black / Orange",
+      "p": 6100
+    },
+    {
+      "name": "MSI GAMING RX 580 4 ГБ",
+      "l": 276,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 276 мм · 1366 МГц · Black / Red",
+      "p": 4700
+    },
+    {
+      "name": "XFX GTR-S XXX Edition RX 580 8 ГБ",
+      "l": 280,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 280 мм · 1257 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "XFX GTR XXX RX 580 8 ГБ",
+      "l": 280,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 280 мм · 1386 МГц · Black / White",
+      "p": 6100
+    },
+    {
+      "name": "MSI GAMING X+ RX 580 8 ГБ",
+      "l": 279,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 279 мм · 1441 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Asus AREZ STRIX OC RX 580 8 ГБ",
+      "l": 298,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 298 мм · 1380 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "XFX GTR-S Black Edition RX 580 8 ГБ",
+      "l": 280,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 280 мм · 1257 МГц · Black",
+      "p": 6100
+    },
+    {
+      "name": "Gigabyte GAMING MI RX 580 4 ГБ",
+      "l": 232,
+      "w": 185,
+      "v": 4,
+      "pins": null,
+      "spec": "GDDR5 · 232 мм · 1355 МГц · Black / Orange",
+      "p": 4700
+    },
+    {
+      "name": "MSI GAMING RX 580 8 ГБ",
+      "l": 276,
+      "w": 185,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 276 мм · 1366 МГц · Black / Red",
+      "p": 6100
+    },
+    {
+      "name": "Biostar RX 580 2048SP 8 ГБ",
+      "l": 201,
+      "w": 150,
+      "v": 8,
+      "pins": "6",
+      "spec": "GDDR5 · 201 мм · 2048 SP",
+      "p": 5400
+    },
+    {
+      "name": "Sapphire PULSE OC RX 580 2048SP 8 ГБ",
+      "l": 232,
+      "w": 160,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 232 мм · 2048 SP",
+      "p": 5200
+    },
+    {
+      "name": "Sapphire PULSE OC 4-Out RX 580 2048SP 8 ГБ",
+      "l": 241,
+      "w": 160,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 241 мм · 2048 SP",
+      "p": 5200
+    },
+    {
+      "name": "Sapphire PULSE OC RX 580 2048SP 4 ГБ",
+      "l": 241,
+      "w": 160,
+      "v": 4,
+      "pins": "8",
+      "spec": "GDDR5 · 241 мм · 2048 SP",
+      "p": 3900
+    },
+    {
+      "name": "MSI ARMOR SP RX 580 2048SP 8 ГБ",
+      "l": 246,
+      "w": 160,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 246 мм · 2048 SP",
+      "p": 5200
+    },
+    {
+      "name": "MSI ARMOR SP RX 580 2048SP 4 ГБ",
+      "l": 246,
+      "w": 160,
+      "v": 4,
+      "pins": "8",
+      "spec": "GDDR5 · 246 мм · 2048 SP",
+      "p": 3900
+    },
+    {
+      "name": "ASRock Phantom Gaming D RX 580 2048SP 8 ГБ",
+      "l": 236.2,
+      "w": 160,
+      "v": 8,
+      "pins": null,
+      "spec": "GDDR5 · 236.2 мм · 2048 SP",
+      "p": 5200
+    },
+    {
+      "name": "PowerColor Red Dragon RX 580 2048SP 8 ГБ",
+      "l": 255,
+      "w": 160,
+      "v": 8,
+      "pins": "8",
+      "spec": "GDDR5 · 255 мм · 2048 SP",
+      "p": 5200
+    }
+  ],
+  [
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · Black",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · White",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · Black",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · White",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D35 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · Black",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D35 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · White",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D35 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · Black",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D35 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · White",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D35 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Black",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D35 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · White",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D35 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Black",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D35 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · White",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · White",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Black",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D35 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · White",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Silver / Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Silver / Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 2,
+      "b": 8,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3000",
+      "a": 2,
+      "b": 8,
+      "speed": 3000,
+      "color": "Silver / Red",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3000 МТ/с · Silver / Red · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D30 32 ГБ 3000",
+      "a": 2,
+      "b": 16,
+      "speed": 3000,
+      "color": "Silver / Red",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3000 МТ/с · Silver / Red · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D45 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 2,
+      "b": 8,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D30 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Red / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Red / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 64 ГБ 3200",
+      "a": 2,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 32 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D45 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2400",
+      "a": 1,
+      "b": 8,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 2,
+      "b": 8,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3000",
+      "a": 2,
+      "b": 4,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 4 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 2,
+      "b": 8,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 1,
+      "b": 16,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3000",
+      "a": 4,
+      "b": 8,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 1,
+      "b": 16,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2666",
+      "a": 1,
+      "b": 8,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Black / Silver · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · White · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · White · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3000",
+      "a": 1,
+      "b": 8,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Silver / Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Silver / Black · CL17",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Black / Silver · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3000",
+      "a": 1,
+      "b": 8,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2666",
+      "a": 2,
+      "b": 16,
+      "speed": 2666,
+      "color": "Red / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 2666 МТ/с · Red / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 2666",
+      "a": 4,
+      "b": 16,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 1,
+      "b": 16,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2666",
+      "a": 1,
+      "b": 8,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 2666",
+      "a": 1,
+      "b": 4,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3000",
+      "a": 2,
+      "b": 16,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · White · CL18",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3200",
+      "a": 1,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 32 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2400",
+      "a": 2,
+      "b": 16,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2400",
+      "a": 1,
+      "b": 8,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2666",
+      "a": 4,
+      "b": 8,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 2,
+      "b": 8,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Red / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Red / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · Black / Silver · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Black / Silver · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 4133",
+      "a": 2,
+      "b": 8,
+      "speed": 4133,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 4133 МТ/с · Black / Silver · CL19",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 3000",
+      "a": 2,
+      "b": 4,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 2 × 4 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 1,
+      "b": 16,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 2400",
+      "a": 1,
+      "b": 4,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 2666",
+      "a": 1,
+      "b": 4,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 3000",
+      "a": 4,
+      "b": 16,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 2,
+      "b": 8,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 4,
+      "b": 4,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D30 32 ГБ 3000",
+      "a": 2,
+      "b": 16,
+      "speed": 3000,
+      "color": "Silver / Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3000 МТ/с · Silver / Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D30 16 ГБ 3000",
+      "a": 2,
+      "b": 8,
+      "speed": 3000,
+      "color": "Silver / Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3000 МТ/с · Silver / Black · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D30 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Silver / Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Silver / Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 2,
+      "b": 8,
+      "speed": 3000,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3000 МТ/с · Black / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3200",
+      "a": 1,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 32 ГБ · 3200 МТ/с · Black / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · Black / Silver · CL18",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D45 64 ГБ 3200",
+      "a": 2,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 32 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · Black · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2666",
+      "a": 2,
+      "b": 4,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 4 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 2400",
+      "a": 4,
+      "b": 16,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2400",
+      "a": 4,
+      "b": 8,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 8 ГБ 2400",
+      "a": 2,
+      "b": 4,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 2 × 4 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 4,
+      "b": 4,
+      "speed": 2400,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 2400 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 4,
+      "b": 4,
+      "speed": 2666,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 2666 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 3000",
+      "a": 4,
+      "b": 16,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 3000",
+      "a": 1,
+      "b": 4,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 4,
+      "b": 4,
+      "speed": 3000,
+      "color": "Black / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 3000 МТ/с · Black / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 1,
+      "b": 16,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 2400",
+      "a": 4,
+      "b": 16,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2400",
+      "a": 4,
+      "b": 8,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 2400",
+      "a": 1,
+      "b": 4,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2400",
+      "a": 4,
+      "b": 4,
+      "speed": 2400,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 2400 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 2666",
+      "a": 4,
+      "b": 16,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 16 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 2666",
+      "a": 4,
+      "b": 8,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 2666",
+      "a": 4,
+      "b": 4,
+      "speed": 2666,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 4 ГБ · 2666 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3000",
+      "a": 1,
+      "b": 16,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3000",
+      "a": 4,
+      "b": 8,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 4 × 8 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 4 ГБ 3000",
+      "a": 1,
+      "b": 4,
+      "speed": 3000,
+      "color": "Red / White",
+      "spec": "ADATA · DDR4 · 1 × 4 ГБ · 3000 МТ/с · Red / White · CL16",
+      "p": 800
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Red / Black",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Red / Black · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 4133",
+      "a": 1,
+      "b": 8,
+      "speed": 4133,
+      "color": "Black / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 4133 МТ/с · Black / Silver · CL19",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3200",
+      "a": 1,
+      "b": 32,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 32 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 3600",
+      "a": 1,
+      "b": 8,
+      "speed": 3600,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3600 МТ/с · Gray / Silver · CL18",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · Gray / Silver · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D20 8 ГБ 4133",
+      "a": 1,
+      "b": 8,
+      "speed": 4133,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 4133 МТ/с · Gray / Silver · CL19",
+      "p": 1700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3200",
+      "a": 2,
+      "b": 8,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D20 64 ГБ 3200",
+      "a": 2,
+      "b": 32,
+      "speed": 3200,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 32 ГБ · 3200 МТ/с · Gray / Silver · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 3600",
+      "a": 2,
+      "b": 8,
+      "speed": 3600,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 3600 МТ/с · Gray / Silver · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D20 32 ГБ 3600",
+      "a": 2,
+      "b": 16,
+      "speed": 3600,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3600 МТ/с · Gray / Silver · CL18",
+      "p": 6700
+    },
+    {
+      "name": "XPG GAMMIX D20 16 ГБ 4133",
+      "a": 2,
+      "b": 8,
+      "speed": 4133,
+      "color": "Gray / Silver",
+      "spec": "ADATA · DDR4 · 2 × 8 ГБ · 4133 МТ/с · Gray / Silver · CL19",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 64 ГБ 3200",
+      "a": 2,
+      "b": 32,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 32 ГБ · 3200 МТ/с · White · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3600",
+      "a": 1,
+      "b": 16,
+      "speed": 3600,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3600 МТ/с · White · CL18",
+      "p": 3400
+    },
+    {
+      "name": "XPG GAMMIX D45 32 ГБ 3200",
+      "a": 1,
+      "b": 32,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 32 ГБ · 3200 МТ/с · White · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D45 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D45 8 ГБ 3200",
+      "a": 1,
+      "b": 8,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 8 ГБ · 3200 МТ/с · White · CL16",
+      "p": 1500
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "Silver",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · Silver · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3200",
+      "a": 1,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 1 × 32 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 6000
+    },
+    {
+      "name": "XPG GAMMIX D10 64 ГБ 3200",
+      "a": 2,
+      "b": 32,
+      "speed": 3200,
+      "color": "Black",
+      "spec": "ADATA · DDR4 · 2 × 32 ГБ · 3200 МТ/с · Black · CL16",
+      "p": 12000
+    },
+    {
+      "name": "XPG GAMMIX D10 16 ГБ 3200",
+      "a": 1,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 1 × 16 ГБ · 3200 МТ/с · White · CL16",
+      "p": 3000
+    },
+    {
+      "name": "XPG GAMMIX D10 32 ГБ 3200",
+      "a": 2,
+      "b": 16,
+      "speed": 3200,
+      "color": "White",
+      "spec": "ADATA · DDR4 · 2 × 16 ГБ · 3200 МТ/с · White · CL16",
+      "p": 6000
+    }
+  ],
+  [
+    {
+      "name": "ADATA LEGEND 710 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA LEGEND 710 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA LEGEND 710 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA LEGEND 710 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 Blade 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 Blade 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S60 Blade 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 Blade 8 ТБ",
+      "v": 8000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 59400
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 Pro 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S60 Blade 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 Blade 4 ТБ",
+      "v": 4000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 29800
+    },
+    {
+      "name": "ADATA LEGEND 700 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S60 Blade 512 ГБ",
+      "v": 512,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 4000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 Blade 512 ГБ",
+      "v": 512,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 4000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 Core 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 Pro 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 Core 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA LEGEND 700 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 Lite 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 Core 500 ГБ",
+      "v": 500,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 3900
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 Pro 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA LEGEND 700 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 Pro 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S5 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 Lite 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA LEGEND 700 GOLD 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S5 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S10 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA LEGEND 750 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA LEGEND 700 GOLD 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA XPG GAMMIX S5 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA LEGEND 750 500 ГБ",
+      "v": 500,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3100
+    },
+    {
+      "name": "ADATA XPG GAMMIX S10 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA XPG GAMMIX S70 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S41 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA LEGEND 700 500 ГБ",
+      "v": 500,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3100
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 240 ГБ",
+      "v": 240,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S7 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S41 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA LEGEND 740 250 ГБ",
+      "v": 250,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S10 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S10 128 ГБ",
+      "v": 128,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 900
+    },
+    {
+      "name": "ADATA XPG GAMMIX S41 256 ГБ",
+      "v": 256,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA LEGEND 700 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA XPG GAMMIX S55 512 ГБ",
+      "v": 512,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 4000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 480 ГБ",
+      "v": 480,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S7 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA LEGEND 700 250 ГБ",
+      "v": 250,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 1700
+    },
+    {
+      "name": "ADATA XPG GAMMIX S50 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S7 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA LEGEND 740 1 ТБ",
+      "v": 1000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 6000
+    },
+    {
+      "name": "ADATA XPG GAMMIX S55 1 ТБ",
+      "v": 1000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 7600
+    },
+    {
+      "name": "ADATA XPG GAMMIX S11 960 ГБ",
+      "v": 960,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 5800
+    },
+    {
+      "name": "ADATA XPG GAMMIX S5 2 ТБ",
+      "v": 2000,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 11800
+    },
+    {
+      "name": "ADATA LEGEND 740 500 ГБ",
+      "v": 500,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3100
+    },
+    {
+      "name": "ADATA LEGEND 700 GOLD 512 ГБ",
+      "v": 512,
+      "g": 3,
+      "spec": "M.2 2280 · NVMe · PCIe 3.0 x4",
+      "p": 3200
+    },
+    {
+      "name": "ADATA XPG GAMMIX S55 2 ТБ",
+      "v": 2000,
+      "g": 4,
+      "spec": "M.2 2280 · NVMe · PCIe 4.0 x4",
+      "p": 15000
+    }
+  ],
+  [
+    {
+      "name": "DeepCool PF500",
+      "w": 500,
+      "spec": "ATX · 500 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 3400
+    },
+    {
+      "name": "DeepCool PF350",
+      "w": 350,
+      "spec": "ATX · 350 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 2500
+    },
+    {
+      "name": "DeepCool PF400",
+      "w": 400,
+      "spec": "ATX · 400 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 2800
+    },
+    {
+      "name": "DeepCool PF450",
+      "w": 450,
+      "spec": "ATX · 450 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 3100
+    },
+    {
+      "name": "DeepCool PF550",
+      "w": 550,
+      "spec": "ATX · 550 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 3700
+    },
+    {
+      "name": "DeepCool PF600",
+      "w": 600,
+      "spec": "ATX · 600 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 4000
+    },
+    {
+      "name": "DeepCool PF650",
+      "w": 650,
+      "spec": "ATX · 650 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 4300
+    },
+    {
+      "name": "DeepCool PF700",
+      "w": 700,
+      "spec": "ATX · 700 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 4600
+    },
+    {
+      "name": "DeepCool PF750",
+      "w": 750,
+      "spec": "ATX · 750 Вт · 80 PLUS Standard · 2 × PCIe 6+2",
+      "p": 4900
+    }
+  ],
+  [
+    {
+      "name": "Ginzzu SL200",
+      "l": 330,
+      "h": 155,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 155 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1526&lang=ru"
+    },
+    {
+      "name": "Ginzzu SL190",
+      "l": 290,
+      "h": 160,
+      "spec": "mATX · видеокарта до 290 мм · кулер до 160 мм",
+      "p": 2200,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=2036&lang=ru"
+    },
+    {
+      "name": "Ginzzu SL220",
+      "l": 330,
+      "h": 155,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 155 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1881&lang=ru"
+    },
+    {
+      "name": "Ginzzu SL300",
+      "l": 330,
+      "h": 155,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 155 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1672&lang=ru"
+    },
+    {
+      "name": "Ginzzu SL400",
+      "l": 330,
+      "h": 155,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 155 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1674&lang=ru"
+    },
+    {
+      "name": "Ginzzu S350",
+      "l": 370,
+      "h": 157,
+      "spec": "mATX · видеокарта до 370 мм · кулер до 157 мм",
+      "p": 4500,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1524&lang=ru"
+    },
+    {
+      "name": "Ginzzu B170",
+      "l": 260,
+      "h": 145,
+      "spec": "mATX · видеокарта до 260 мм · кулер до 145 мм",
+      "p": 1400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=2217&lang=ru"
+    },
+    {
+      "name": "Ginzzu B180",
+      "l": 260,
+      "h": 145,
+      "spec": "mATX · видеокарта до 260 мм · кулер до 145 мм",
+      "p": 1400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1573&lang=ru"
+    },
+    {
+      "name": "Ginzzu B190",
+      "l": 260,
+      "h": 145,
+      "spec": "mATX · видеокарта до 260 мм · кулер до 145 мм",
+      "p": 1400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1574&lang=ru"
+    },
+    {
+      "name": "Ginzzu B200",
+      "l": 260,
+      "h": 145,
+      "spec": "mATX · видеокарта до 260 мм · кулер до 145 мм",
+      "p": 1400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1575&lang=ru"
+    },
+    {
+      "name": "Ginzzu A180",
+      "l": 310,
+      "h": 150,
+      "spec": "mATX · видеокарта до 310 мм · кулер до 150 мм",
+      "p": 2800,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1491&lang=ru"
+    },
+    {
+      "name": "Ginzzu A200",
+      "l": 310,
+      "h": 150,
+      "spec": "mATX · видеокарта до 310 мм · кулер до 150 мм",
+      "p": 2800,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1516&lang=ru"
+    },
+    {
+      "name": "Ginzzu C200",
+      "l": 345,
+      "h": 150,
+      "spec": "mATX · видеокарта до 345 мм · кулер до 150 мм",
+      "p": 3800,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1519&lang=ru"
+    },
+    {
+      "name": "Ginzzu D350",
+      "l": 320,
+      "h": 148,
+      "spec": "mATX · видеокарта до 320 мм · кулер до 148 мм",
+      "p": 3100,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1572&lang=ru"
+    },
+    {
+      "name": "Ginzzu D380",
+      "l": 320,
+      "h": 148,
+      "spec": "mATX · видеокарта до 320 мм · кулер до 148 мм",
+      "p": 3100,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1834&lang=ru"
+    },
+    {
+      "name": "Ginzzu CL180",
+      "l": 330,
+      "h": 165,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 165 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1679&lang=ru"
+    },
+    {
+      "name": "Ginzzu CL190",
+      "l": 330,
+      "h": 165,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 165 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1793&lang=ru"
+    },
+    {
+      "name": "Ginzzu CL200",
+      "l": 330,
+      "h": 165,
+      "spec": "mATX · видеокарта до 330 мм · кулер до 165 мм",
+      "p": 3400,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1680&lang=ru"
+    },
+    {
+      "name": "Ginzzu CL500",
+      "l": 340,
+      "h": 165,
+      "spec": "mATX · видеокарта до 340 мм · кулер до 165 мм",
+      "p": 3600,
+      "url": "https://www.ginzzu.ru/?category=810&controller=product&id=1795&lang=ru"
+    }
+  ]
+]
